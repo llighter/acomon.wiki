@@ -19,7 +19,7 @@
 
 #### 결론: $(document).ready()> $(document).ready(function() { }) > window.onload 
 
-참고:
+참고: https://github.com/llighter/acomon/tree/jb_works
 
 ##### ps. 종원이형에게) 미안요ㅠㅠㅠ
 
