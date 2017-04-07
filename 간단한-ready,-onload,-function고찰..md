@@ -1,14 +1,14 @@
 
-#####  window.onload = function() {
-#####   	 console.log("AAA1");
-#####  }
-#####  function gogogo() {
-#####  	console.log("BBB1");
-#####  }
-#####  $(document).ready(function() {
-#####      console.log("$(document).ready(function()");
-#####  });
-#####  $(document).ready(gogogo());
+`  window.onload = function() {`
+`   	 console.log("AAA1");`
+`  }`
+`  function gogogo() {`
+`  	console.log("BBB1");`
+`  }`
+`  $(document).ready(function() {`
+`      console.log("$(document).ready(function()");`
+`  });`
+`  $(document).ready(gogogo());`
 
 
 ***
