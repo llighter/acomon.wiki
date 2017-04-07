@@ -8,10 +8,12 @@
 #####  $(document).ready(function() {
 #####      console.log("$(document).ready(function()");
 #####  });
-
 #####  $(document).ready(gogogo());
 
+
+***
 ##### ////////////// output:
+
 ##### BBB1
 ##### $(document).ready(function()
 ##### AAA1
