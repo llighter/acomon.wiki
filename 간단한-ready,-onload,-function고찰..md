@@ -1,15 +1,14 @@
 
-`  window.onload = function() {`
-`   	 console.log("AAA1");`
-`  }`
-`  function gogogo() {`
-`  	console.log("BBB1");`
-`  }`
-`  $(document).ready(function() {`
-`      console.log("$(document).ready(function()");`
-`  });`
-`  $(document).ready(gogogo());`
-
+##### `  window.onload = function() {`
+##### `   	 console.log("AAA1");`
+##### `  }`
+##### `  function gogogo() {`
+##### `  	console.log("BBB1");`
+##### `  }`
+##### `  $(document).ready(function() {`
+##### `      console.log("$(document).ready(function()");`
+##### `  });`
+##### `  $(document).ready(gogogo());`
 
 ***
 ##### ////////////// output:
@@ -18,7 +17,7 @@
 ##### $(document).ready(function()
 ##### AAA1
 
-### 결론: $(document).ready()> $(document).ready(function() { }) > window.onload 
+#### 결론: $(document).ready()> $(document).ready(function() { }) > window.onload 
 
 ##### ps. 종원이형에게) 미안요ㅠㅠㅠ
 
