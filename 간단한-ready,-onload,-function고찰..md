@@ -18,8 +18,8 @@
 ##### AAA1
 
 ### 결론순서: 
-#### 1. $(document).ready() ...
-#### 2. $(document).ready(funtion name()...
+#### 1. $(document).ready()
+#### 2. $(document).ready(funtionName(){  });
 #### 3. window.onload
 
 #### 참고: https://github.com/llighter/acomon/blob/jb_works/git_proj2/readyOnload.html
